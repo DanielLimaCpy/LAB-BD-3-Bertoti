@@ -6,5 +6,4 @@ import java.util.UUID;
 
 @Repository
 public interface FilmeRepository extends JpaRepository<Filme, UUID> {
-    // A mágica acontece aqui - não precisamos escrever nada
 }

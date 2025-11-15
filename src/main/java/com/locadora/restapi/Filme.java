@@ -10,7 +10,7 @@ import jakarta.persistence.Table;
 import java.util.UUID;
 
 @Entity
-@Table(name = "filmes") // Nome da tabela no Postgres
+@Table(name = "filmes")
 public class Filme {
 
     @Id
@@ -19,7 +19,7 @@ public class Filme {
 
     private String nome;
 
-    // Construtor vazio (obrigatório para JPA)
+    
     public Filme() {
     }
 
@@ -27,7 +27,7 @@ public class Filme {
         this.nome = nome;
     }
 
-    // Getters e Setters
+
     public UUID getId() {
         return id;
     }

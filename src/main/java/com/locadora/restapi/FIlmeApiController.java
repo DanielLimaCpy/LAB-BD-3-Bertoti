@@ -8,10 +8,9 @@ import org.springframework.web.bind.annotation.*;
 import java.util.Optional;
 import java.util.UUID;
 
-// Permite que o 'index.html' (rodando localmente) acesse a API
 @CrossOrigin(origins = {"http://localhost:8080", "http://127.0.0.1:5500", "null"})
 @RestController
-@RequestMapping("/filmes") // Caminho da API alterado para /filmes
+@RequestMapping("/filmes") 
 class FilmeApiController {
 
     private final FilmeRepository repository;
