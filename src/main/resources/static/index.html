@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locadora API</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+    <h1>Locadora</h1>
+
+    <h2>Adicionar/Editar Filme</h2>
+    <form id="form-filme">
+        <input type="hidden" id="filme-id">
+
+        <input type="text" id="filme-nome" placeholder="Nome do Filme" required>
+        <button type="submit" class="primary">Salvar</button>
+        <button type="button" id="btn-cancelar" style="display:none;">Cancelar</button>
+    </form>
+
+    <h2>Catálogo</h2>
+    <ul id="lista-filmes">
+    </ul>
+</div>
+
+<script src="index.js" defer></script>
+</body>
+</html>
